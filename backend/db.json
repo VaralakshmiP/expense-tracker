@@ -1,0 +1,74 @@
+{
+  "expenses": [
+    {
+      "id": "1741235298175",
+      "amount": 1000,
+      "category": "Food",
+      "date": "2025-03-07",
+      "description": "Team lunch"
+    },
+    {
+      "id": "1741235349060",
+      "amount": 100,
+      "category": "Food",
+      "date": "2025-03-07",
+      "description": "Team lunch"
+    },
+    {
+      "id": "1741236482150",
+      "amount": 123,
+      "category": "Bread",
+      "date": "2025-03-10",
+      "description": "Brought bread"
+    },
+    {
+      "id": "1741237914474",
+      "amount": 50,
+      "category": "Food",
+      "date": "2025-03-10",
+      "description": "Ice cream"
+    },
+    {
+      "id": "1741238434448",
+      "amount": 987,
+      "category": "Travel",
+      "date": "2025-02-24",
+      "description": "Travel"
+    },
+    {
+      "id": "1741238963660",
+      "amount": 789,
+      "category": "Food",
+      "date": "2025-03-03",
+      "description": "Team lunch"
+    },
+    {
+      "id": "1741239600257",
+      "amount": 1099,
+      "category": "Travel",
+      "date": "2025-02-24",
+      "description": "Went to Temple"
+    },
+    {
+      "id": "1742027658718",
+      "amount": 12,
+      "category": "cloth",
+      "date": "2025-03-21",
+      "description": "da"
+    },
+    {
+      "id": 1742038553728,
+      "amount": 400,
+      "category": "Groceries",
+      "date": "2025-03-15",
+      "description": "Dmart"
+    },
+    {
+      "id": 1742038732224,
+      "amount": 2000,
+      "category": "Shopping",
+      "date": "2025-03-15",
+      "description": ""
+    }
+  ]
+}
